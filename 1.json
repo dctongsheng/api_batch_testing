@@ -1,0 +1,73 @@
+{
+  "url": "http://10.224.28.80:10103/api/v1/multi_chat/multi_chat_agent_prd",
+  "created_at": "2025-10-23 10:03:04",
+  "xtoken_file": "/Users/bws/code25/manim_learn/1022_test_all_plan/xtoken",
+  "queries_file": "/Users/bws/code25/manim_learn/1022_test_all_plan/query.txt",
+  "data_file": "/Users/bws/code25/manim_learn/1022_test_all_plan/data.py",
+  "data_index": 0,
+  "record_index": 0,
+  "count": 1,
+  "results": [
+    {
+      "query": "我想使用cell2loction进行细胞注释。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想使用cell2loction进行细胞注释。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTg0Nzg0LCJleHAiOjE3NjEyMjc5ODQsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjlmN2FlZTdkLTIwYzQtNGMyZC1hZDk0LWE1NjE0NzM1YmY5YyIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.Dhh8jVLIDJX2yF9zdEVsjvsAkd4EuzGGOaXlhrf8U6c",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              ""
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "f1015751-c5f7-4083-a523-c0e78db1d04a",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "f1015751-c5f7-4083-a523-c0e78db1d04a",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 15421.83
+      }
+    }
+  ]
+}

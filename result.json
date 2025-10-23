@@ -1,0 +1,1034 @@
+{
+  "url": "http://10.224.28.80:10103/api/v1/multi_chat/multi_chat_agent_prd",
+  "created_at": "2025-10-22 13:55:34",
+  "xtoken_file": "/Users/bws/code25/manim_learn/1022_test_all_plan/xtoken",
+  "queries_file": "/Users/bws/code25/manim_learn/1022_test_all_plan/query.txt",
+  "data_file": "/Users/bws/code25/manim_learn/1022_test_all_plan/data.py",
+  "data_index": 0,
+  "record_index": 0,
+  "count": 18,
+  "results": [
+    {
+      "query": "我想使用cell2loction进行细胞注释。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想使用cell2loction进行细胞注释。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 500,
+        "body": {
+          "detail": "Internal server error: 500: Internal server error: list index out of range"
+        },
+        "elapsed_ms": 16009.12
+      }
+    },
+    {
+      "query": "我想使用ScanpyDPT进行时序分析。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想使用ScanpyDPT进行时序分析。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 500,
+        "body": {
+          "detail": "Internal server error: 500: Internal server error: list index out of range"
+        },
+        "elapsed_ms": 17156.39
+      }
+    },
+    {
+      "query": "我想进行CNV分析。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想进行CNV分析。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "CNVpytor_WGS_CNV"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "dc1413ec-083d-48a1-9732-b79ff71148ca",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "dc1413ec-083d-48a1-9732-b79ff71148ca",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 12081.13
+      }
+    },
+    {
+      "query": "我想进行PAGA时序分析。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想进行PAGA时序分析。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "Stereo_Miner_Pseudotime"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "c7f8b07b-5fbb-4882-9876-698293da94e2",
+            "planning_steps": [
+              {
+                "title": "Stereo_Miner_Pseudotime",
+                "tools": "",
+                "step": 1,
+                "name": "Stereo_Miner_Pseudotime",
+                "description": "StereoMiner伪时间分析工作流用于解析不同细胞簇间的发育轨迹及时序关系。该流程基于Monocle3算法，通过基因表达谱推断细胞分化路径，并识别关键调控基因。主要输出包括细胞伪时间值、发育轨迹图及动态表达的标记基因图表，支持用户深入理解细胞命运决定的分子机制。适用于时空组学数据中的细胞发育研究。",
+                "oid": "67921a96f72d93061c161e24",
+                "input": "[]",
+                "output": "[]",
+                "raw_input_params": "{'Stereo_Miner_Pseudotime_v1.SampleID': 'String', 'Stereo_Miner_Pseudotime_v1.h5ad': 'File', 'Stereo_Miner_Pseudotime_v1.ClusterSelection': 'String (default = \"ALL\")', 'Stereo_Miner_Pseudotime_v1.Method': 'String (default = \"monocle3\")', 'Stereo_Miner_Pseudotime_v1.annocluster': 'String (default = \"seurat_clusters\")'}",
+                "raw_output_params": "{'Stereo_Miner_Pseudotime_v1.pseudotime_result': 'File'}",
+                "plan_type": "wdl",
+                "previous_step": ""
+              }
+            ]
+          }
+        },
+        "elapsed_ms": 12361.05
+      }
+    },
+    {
+      "query": "我想对数据进行补全。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据进行补全。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "QUILT2_impute"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "32a632cb-07fe-442d-b520-6ea28554469a",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "32a632cb-07fe-442d-b520-6ea28554469a",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 11403.83
+      }
+    },
+    {
+      "query": "我想对数据使用scanpy进行聚类。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据使用scanpy进行聚类。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "scRNA-seq_v3"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "4a49aa12-ca81-48d9-a057-78ecd3d5637b",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "4a49aa12-ca81-48d9-a057-78ecd3d5637b",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 16237.9
+      }
+    },
+    {
+      "query": "我想对数据进行细胞间互作分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据进行细胞间互作分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "Stereo_Miner_Interaction"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "94d1dd76-4d08-4d75-abf5-4f9f14d8ca55",
+            "planning_steps": [
+              {
+                "title": "Stereo_Miner_Interaction",
+                "tools": "",
+                "step": 1,
+                "name": "Stereo_Miner_Interaction",
+                "description": "StereoMiner交互分析工作流用于计算细胞簇间的相互作用，支持CellChat和Cellphonedb两种工具。CellChat基于配体-受体表达模式推断细胞间通信，识别信号通路；Cellphonedb通过统计方法分析配体-受体互作，评估细胞间通信概率。工作流可生成交互网络图、统计表等结果，适用于解析组织微环境中的细胞通讯机制。",
+                "oid": "67921aa9e0a7ffc0f5b83823",
+                "input": "[]",
+                "output": "[]",
+                "raw_input_params": "{'Stereo_Miner_Interaction_v0.SampleID': 'String', 'Stereo_Miner_Interaction_v0.h5ad': 'File', 'Stereo_Miner_Interaction_v0.reference': 'String', 'Stereo_Miner_Interaction_v0.InteractionTool': 'String (default = \"CellChat\")', 'Stereo_Miner_Interaction_v0.CommunProbMethod': 'String (default = \"truncatedMean\")', 'Stereo_Miner_Interaction_v0.annocluster': 'String (default = \"seurat_clusters\")'}",
+                "raw_output_params": "{'Stereo_Miner_Interaction_v0.interaction_result': 'File? (optional)'}",
+                "plan_type": "wdl",
+                "previous_step": ""
+              }
+            ]
+          }
+        },
+        "elapsed_ms": 11046.23
+      }
+    },
+    {
+      "query": "我想对数据进行聚类分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据进行聚类分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "Stereo_Miner_Clustering"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "9a59d29e-5d6d-4ea5-9492-0c31b6e7dee2",
+            "planning_steps": [
+              {
+                "title": "Stereo_Miner_Clustering",
+                "tools": "",
+                "step": 1,
+                "name": "Stereo_Miner_Clustering",
+                "description": "该工作流基于标准化表达矩阵，通过降维（如PCA、UMAP）和聚类分析（Leiden或Louvain算法）识别细胞群体及其标记基因。支持使用Stereopy或Spateo工具进行空间转录组数据的聚类分析，并生成标记基因表和可视化结果。主要输出包括聚类图、UMAP图、h5ad格式分析文件及标记基因热图等，用于揭示数据中的细胞异质性与功能特征。推荐参数设置已优化，适用于大规模细胞数据的高效分析。",
+                "oid": "67921a81f72d93061c161e1e",
+                "input": "[]",
+                "output": "[]",
+                "raw_input_params": "{'StereoMiner_Clustering_v1.SampleID': 'String', 'StereoMiner_Clustering_v1.h5File': 'File', 'StereoMiner_Clustering_v1.FeatureSelection': 'String (default = \"True\")', 'StereoMiner_Clustering_v1.PcsNumber': 'Int (default = 50)', 'StereoMiner_Clustering_v1.DimensionalReduction': 'String (default = \"UMAP\")', 'StereoMiner_Clustering_v1.UsePcsNumber': 'Int (default = 30)', 'StereoMiner_Clustering_v1.NeighborhoodSize': 'Int (default = 20)', 'StereoMiner_Clustering_v1.ClusteringMethod': 'String (default = \"leiden\")', 'StereoMiner_Clustering_v1.Resolution': 'Float (default = 0.5)', 'StereoMiner_Clustering_v1.ClusteringTool': 'String (default = \"Stereopy\")'}",
+                "raw_output_params": "{'StereoMiner_Clustering_v1.clusterPng': 'File? (optional)', 'StereoMiner_Clustering_v1.clusterPdf': 'File? (optional)', 'StereoMiner_Clustering_v1.cluster_umap': 'File? (optional)', 'StereoMiner_Clustering_v1.cluster_umap_pdf': 'File? (optional)', 'StereoMiner_Clustering_v1.cluster_anndata': 'File? (optional)', 'StereoMiner_Clustering_v1.find_marker_genes': 'File? (optional)', 'StereoMiner_Clustering_v1.marker_gene_heatmap': 'File? (optional)', 'StereoMiner_Clustering_v1.marker_gene_heatmap_pdf': 'File? (optional)'}",
+                "plan_type": "wdl",
+                "previous_step": ""
+              }
+            ]
+          }
+        },
+        "elapsed_ms": 10562.96
+      }
+    },
+    {
+      "query": "我想对数据进行GeneModule分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据进行GeneModule分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "MINI-EX"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "787cb114-7fba-4909-862c-b7002f60b82b",
+            "planning_steps": [
+              {
+                "title": "MINI-EX",
+                "tools": "",
+                "step": 1,
+                "name": "MINI-EX",
+                "description": "该工作流（MINI-EX）基于单细胞RNA测序数据，用于推断植物细胞类型特异性的基因调控网络。主要功能包括：利用GRNBoost2进行表达量驱动的调控网络推断、TF结合位点富集分析、根据细胞簇标记筛选调控子、计算网络统计指标及功能富集分析，并整合多指标对调控子进行排序。支持Arabidopsis、rice和maize的motif数据以提高精度。适用于解析植物单细胞水平的基因调控机制。",
+                "oid": "68510f8fbf72113578781d81",
+                "input": "[]",
+                "output": "[]",
+                "raw_input_params": "{'mini_ex.input_h5ad': 'File', 'mini_ex.project_name': 'String', 'mini_ex.key': 'String', 'mini_ex.tf_data': 'File', 'mini_ex.spe': 'String'}",
+                "raw_output_params": "{'mini_ex.logfile': 'File', 'mini_ex.grnboost2': 'File', 'mini_ex.go_enrichment': 'File', 'mini_ex.regulons': 'File', 'mini_ex.figures': 'File', 'mini_ex.img': 'File'}",
+                "plan_type": "wdl",
+                "previous_step": ""
+              }
+            ]
+          }
+        },
+        "elapsed_ms": 11057.03
+      }
+    },
+    {
+      "query": "我想对数据进行细胞注释",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据进行细胞注释",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "PanGenie_WGS_SV"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "4aeadee8-fd0e-4c2a-bedf-d512e7ced6df",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "4aeadee8-fd0e-4c2a-bedf-d512e7ced6df",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 12358.87
+      }
+    },
+    {
+      "query": "我想对数据使用leiden进行细胞聚类",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据使用leiden进行细胞聚类",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 500,
+        "body": {
+          "detail": "Internal server error: 500: Internal server error: list index out of range"
+        },
+        "elapsed_ms": 16216.69
+      }
+    },
+    {
+      "query": "我想对数据进行差异分析并且进行富集分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想对数据进行差异分析并且进行富集分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "text": "您好！感谢您的提问。关于差异分析和富集分析，我可以为您提供以下信息：\n\n1. 差异分析：这是比较不同条件下基因表达水平差异的常用方法。您需要先确定要比较的组别，然后选择合适的统计方法（如t检验、DESeq2等）来识别差异表达基因。\n\n2. 富集分析：在获得差异表达基因后，您可以进行富集分析来了解这些基因在哪些生物过程或通路中显著富集。常用的富集分析方法包括GO富集分析和KEGG通路分析。\n\n3. 工作流程：通常的流程是：数据预处理 -> 差异分析 -> 富集分析。您可以使用R或Python中的相关包（如DESeq2、clusterProfiler等）来完成这些分析。\n\n4. 结果解读：差异分析结果会给出显著差异表达的基因列表，而富集分析结果会显示显著富集的GO terms或KEGG通路，帮助您理解这些差异基因可能涉及的生物学功能。\n\n如果您需要更详细的步骤指导或代码示例，请告诉我您使用的具体数据类型（如RNA-seq、scRNA-seq等）和分析工具，我可以为您提供更针对性的建议。",
+            "conversation_id": "e21055e9-ffdc-4ba8-b344-bce220445268",
+            "mul_chat": true
+          }
+        },
+        "elapsed_ms": 14529.82
+      }
+    },
+    {
+      "query": "我想进行去批次整合分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想进行去批次整合分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "Single-cell-multi-sample-anlysis"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "2ea46bad-ee82-43b4-a049-14dbf34f4ff8",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "2ea46bad-ee82-43b4-a049-14dbf34f4ff8",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 11637.44
+      }
+    },
+    {
+      "query": "我想进行空间域识别",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想进行空间域识别",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTExNTIyLCJleHAiOjE3NjExNTQ3MjIsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjA0YTMzMWNhLTg5ZWEtNDkxNi04YTA5LTViZjM0Mzk5ODg2ZiIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.xtFdzZDCE4FK8a5i4oJ2m3A27YoTLiX1RQwgJtOZrvw",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "text": "感谢您的提问！目前我们的系统支持的分析功能包括细胞注释、轨迹推断、RNA速率、细胞分群、数据填补、配准、数据整合、多组学、细胞互作、降维表征、邻域图、预处理、基因模块、基因富集、拷贝数变异分析和格式转化。虽然空间域识别不在我们当前支持的分析范围内，但如果您有与上述功能相关的需求，我很乐意为您提供帮助。请告诉我您具体想分析的内容，我会尽力协助您进行正确的智能分析。",
+            "conversation_id": "5f517d1e-77ec-446d-9e25-1aaa0874661f",
+            "mul_chat": true
+          }
+        },
+        "elapsed_ms": 8531.17
+      }
+    },
+    {
+      "query": "帮我进行富集分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "帮我进行富集分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTg0Nzg0LCJleHAiOjE3NjEyMjc5ODQsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjlmN2FlZTdkLTIwYzQtNGMyZC1hZDk0LWE1NjE0NzM1YmY5YyIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.Dhh8jVLIDJX2yF9zdEVsjvsAkd4EuzGGOaXlhrf8U6c",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "Stereo_Miner_Enrichment"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "49083615-fa67-4cad-a36f-81b23a0044ca",
+            "planning_steps": [
+              {
+                "title": "Stereo_Miner_Enrichment",
+                "tools": "",
+                "step": 1,
+                "name": "Stereo_Miner_Enrichment",
+                "description": "StereoMiner高级分析工作流基于stereopy生成的marker_gene.csv文件，利用clusterProfiler软件对各细胞类型的差异表达基因进行GO和KEGG功能富集分析。该流程通过筛选显著差异基因（P-value < 0.05且Log2FC > 0.5），识别在基因本体和代谢通路中显著富集的功能类别，并支持多簇并行计算。主要输出包括GO与KEGG的气泡图、网络图及结果...",
+                "oid": "67921ab5f72d93061c161e30",
+                "input": "[]",
+                "output": "[]",
+                "raw_input_params": "{'Stereo_Miner_Enrichment_v1.SampleID': 'String', 'Stereo_Miner_Enrichment_v1.Markercsv': 'File', 'Stereo_Miner_Enrichment_v1.p': 'Float (default = 0.05)', 'Stereo_Miner_Enrichment_v1.reference': 'String', 'Stereo_Miner_Enrichment_v1.pAdjustMethod': 'String (default = \"BH\")'}",
+                "raw_output_params": "{'Stereo_Miner_Enrichment_v1.enrichment_result': 'Array[File]'}",
+                "plan_type": "wdl",
+                "previous_step": ""
+              }
+            ],
+            "text": "已经根据你的需求为你生成的pipleline如下："
+          }
+        },
+        "elapsed_ms": 12319.41
+      }
+    },
+    {
+      "query": "帮我进行富集分析",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "帮我进行富集分析",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTg0Nzg0LCJleHAiOjE3NjEyMjc5ODQsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjlmN2FlZTdkLTIwYzQtNGMyZC1hZDk0LWE1NjE0NzM1YmY5YyIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.Dhh8jVLIDJX2yF9zdEVsjvsAkd4EuzGGOaXlhrf8U6c",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              "Stereo_Miner_Enrichment"
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "c3d6c3af-7d13-41d8-8fb0-4909b4fcce69",
+            "planning_steps": [
+              {
+                "title": "Stereo_Miner_Enrichment",
+                "tools": "",
+                "step": 1,
+                "name": "Stereo_Miner_Enrichment",
+                "description": "StereoMiner高级分析工作流基于stereopy生成的marker_gene.csv文件，利用clusterProfiler软件对各细胞类型的差异表达基因进行GO和KEGG功能富集分析。该流程通过筛选显著差异基因（P-value < 0.05且Log2FC > 0.5），识别在基因本体和代谢通路中显著富集的功能类别，并支持多簇并行计算。主要输出包括GO与KEGG的气泡图、网络图及结果...",
+                "oid": "67921ab5f72d93061c161e30",
+                "input": "[]",
+                "output": "[]",
+                "raw_input_params": "{'Stereo_Miner_Enrichment_v1.SampleID': 'String', 'Stereo_Miner_Enrichment_v1.Markercsv': 'File', 'Stereo_Miner_Enrichment_v1.p': 'Float (default = 0.05)', 'Stereo_Miner_Enrichment_v1.reference': 'String', 'Stereo_Miner_Enrichment_v1.pAdjustMethod': 'String (default = \"BH\")'}",
+                "raw_output_params": "{'Stereo_Miner_Enrichment_v1.enrichment_result': 'Array[File]'}",
+                "plan_type": "wdl",
+                "previous_step": ""
+              }
+            ],
+            "text": "已经根据你的需求为你生成的pipleline如下："
+          }
+        },
+        "elapsed_ms": 13606.18
+      }
+    },
+    {
+      "query": "我想使用cell2loction进行细胞注释。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想使用cell2loction进行细胞注释。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTg0Nzg0LCJleHAiOjE3NjEyMjc5ODQsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjlmN2FlZTdkLTIwYzQtNGMyZC1hZDk0LWE1NjE0NzM1YmY5YyIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.Dhh8jVLIDJX2yF9zdEVsjvsAkd4EuzGGOaXlhrf8U6c",
+        "state": 1
+      },
+      "response": {
+        "status_code": 500,
+        "body": {
+          "detail": "Internal server error: 500: Internal server error: list index out of range"
+        },
+        "elapsed_ms": 18465.34
+      }
+    },
+    {
+      "query": "我想使用cell2loction进行细胞注释。",
+      "request": {
+        "data_choose": {
+          "records": [
+            {
+              "omicsType": "",
+              "dataType": "0",
+              "omics": "STOmics",
+              "name": "mouse_c2l.h5ad",
+              "menuPath": "/Files/ResultData/Workflow/W202506120003255",
+              "parentId": "970f51f24b394d31a53a125118df0488",
+              "projectId": "P20250825162608720",
+              "srcFilePath": "/stomics/PM/odms/test/ods/stomics/analysisResult/worflow/P1600787473158537217/202506/test_1938541728136495105/result/Clustering/A02677B5_cluster_anndata.h5ad",
+              "menuId": "",
+              "species": "",
+              "wfName": "",
+              "tissue": "",
+              "processId": "SC_Miner_Clustering_v0"
+            }
+          ]
+        },
+        "query_template": "我想使用cell2loction进行细胞注释。",
+        "conversation_id": "",
+        "xtoken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzc5YTc0M2FjNWFmNWY2MDQ1ZmVlM2VkZjFlZTg3ODcwIiwiaWF0IjoxNzYxMTg0Nzg0LCJleHAiOjE3NjEyMjc5ODQsInVzZXJuYW1lIjoiYml3ZW5zaHVhaSIsImVtYWlsIjoiYml3ZW5zaHVhaUBnZW5vbWljcy5jbiIsInNlc3Npb25JZCI6IjlmN2FlZTdkLTIwYzQtNGMyZC1hZDk0LWE1NjE0NzM1YmY5YyIsInNlc3Npb25MaW1pdGVkIjp0cnVlLCJjbGllbnRBcHAiOiJkY3MtY2xvdWQtZnJvbnQifQ.Dhh8jVLIDJX2yF9zdEVsjvsAkd4EuzGGOaXlhrf8U6c",
+        "state": 1
+      },
+      "response": {
+        "status_code": 200,
+        "body": {
+          "code": 200,
+          "message": "Success",
+          "planning_result": {
+            "preloading": [
+              "raw",
+              "qc",
+              "pca",
+              "umap",
+              "spatial",
+              "embedding",
+              "neighbor",
+              "annotation",
+              "cluster",
+              "batch"
+            ],
+            "lastnode": [
+              ""
+            ],
+            "projectid": "P20250825162608720",
+            "mul_chat": false,
+            "conversation_id": "a0a23d2d-d34b-4b38-9645-a72e3bfcab97",
+            "planning_steps": {
+              "text": "对不起，数据库中没有找到合适的app",
+              "conversation_id": "a0a23d2d-d34b-4b38-9645-a72e3bfcab97",
+              "mul_chat": true
+            }
+          }
+        },
+        "elapsed_ms": 17813.4
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>接口测试前端</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 24px; }
+    h1 { font-size: 20px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+    label { display: inline-block; margin: 6px 0; }
+    input[type="number"], input[type="text"], textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+    textarea { min-height: 80px; }
+    button { padding: 8px 16px; margin-right: 8px; }
+    pre { background: #f7f7f7; padding: 12px; border-radius: 6px; overflow: auto; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  </style>
+</head>
+<body>
+  <h1>接口测试前端（单次 / 批量）</h1>
+
+  <div class="card">
+    <h2>配置</h2>
+    <div class="row">
+      <div>
+        <label>URL</label>
+        <input id="url" type="text" value="__DEFAULT_URL__" />
+      </div>
+      <div>
+        <label>xtoken 路径（文件回退）</label>
+        <input id="xtoken_path" type="text" value="__DEFAULT_XTOKEN_PATH__" />
+      </div>
+      <div>
+        <label>queries 路径（批量，文件回退）</label>
+        <input id="queries_path" type="text" value="__DEFAULT_QUERIES_PATH__" />
+      </div>
+      <div>
+        <label>data 路径（文件回退）</label>
+        <input id="data_path" type="text" value="__DEFAULT_DATA_PATH__" />
+      </div>
+      <div>
+        <label>输出路径</label>
+        <input id="out_path" type="text" value="__DEFAULT_OUT_PATH__" />
+      </div>
+    </div>
+    <div class="row" style="margin-top: 8px;">
+      <div>
+        <label>data 索引</label>
+        <input id="data_idx" type="number" value="0" />
+      </div>
+      <div>
+        <label>record 索引</label>
+        <input id="record_idx" type="number" value="0" />
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>表单直填（优先）</h2>
+    <div class="row">
+      <div>
+        <label>xtoken（留空则使用文件）</label>
+        <input id="xtoken_value" type="text" value="__DEFAULT_XTOKEN_VALUE__" />
+      </div>
+    </div>
+    <label>data JSON（留空则使用文件，示例为 records 单项）</label>
+    <textarea id="data_json">__DEFAULT_DATA_JSON__</textarea>
+  </div>
+
+  <div class="card">
+    <h2>单次请求</h2>
+    <label>query（表单直填）</label>
+    <textarea id="query">帮我进行富集分析</textarea>
+    <div style="margin-top: 8px;">
+      <button onclick="runSingle()">发起单次请求</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>批量请求</h2>
+    <label>queries（每行一个；留空则使用文件）</label>
+    <textarea id="queries_text" placeholder="每行一个问题"></textarea>
+    <div class="row">
+      <div>
+        <label>limit（仅测试前 N 条，留空表示全部）</label>
+        <input id="limit" type="number" placeholder="留空或数字" />
+      </div>
+    </div>
+    <div style="margin-top: 8px;">
+      <button onclick="runBatch()">发起批量请求</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>结果</h2>
+    <pre id="result"></pre>
+  </div>
+
+<script>
+function jsonPretty(obj) { return JSON.stringify(obj, null, 2); }
+function safeParse(str) { try { return JSON.parse(str); } catch (e) { return null; } }
+function getCommon() {
+  return {
+    url: document.getElementById('url').value.trim(),
+    xtoken_path: document.getElementById('xtoken_path').value.trim(),
+    queries_path: document.getElementById('queries_path').value.trim(),
+    data_path: document.getElementById('data_path').value.trim(),
+    out_path: document.getElementById('out_path').value.trim(),
+    data_idx: parseInt(document.getElementById('data_idx').value, 10) || 0,
+    record_idx: parseInt(document.getElementById('record_idx').value, 10) || 0,
+    xtoken: document.getElementById('xtoken_value').value.trim(),
+    data_choose: safeParse(document.getElementById('data_json').value)
+  };
+}
+async function runSingle() {
+  const body = getCommon();
+  body.query = document.getElementById('query').value.trim();
+  const resp = await fetch('/api/run_single', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const data = await resp.json();
+  document.getElementById('result').textContent = jsonPretty(data);
+}
+async function runBatch() {
+  const body = getCommon();
+  body.queries_text = document.getElementById('queries_text').value;
+  const limitVal = document.getElementById('limit').value.trim();
+  body.limit = limitVal ? parseInt(limitVal, 10) : null;
+  const resp = await fetch('/api/run_batch', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const data = await resp.json();
+  document.getElementById('result').textContent = jsonPretty(data);
+}
+</script>
+</body>
+</html>
